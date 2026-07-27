@@ -23,6 +23,10 @@ This project demonstrates an end-to-end unsupervised machine learning workflow, 
 
 ---
 
+## Project Screenshot
+
+![Project Screenshot](screenshot.png)
+
 ## 📂 Repository Structure
 
 ```
